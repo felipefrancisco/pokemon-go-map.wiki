@@ -1,4 +1,4 @@
-# Pokémon Go - World Map API Docs.
+# Pokémon Go - World Map API Docs
 
 ## Request Types Defnition
 
