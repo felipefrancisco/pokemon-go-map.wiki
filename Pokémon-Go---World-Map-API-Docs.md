@@ -29,6 +29,7 @@ Both Facebook and Google+ authentication returns an Access Token as result of th
 
 Accepts both `facebook` or `google`.
 
+---
 
 ### MarkerRequest Definition
 This request is received by the `/api/marker` endpoint.
